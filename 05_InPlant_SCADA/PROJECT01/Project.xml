@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project name="PROJECT01" description="" project_version="" system_version="1.2" creator="lmy" projectid="9F98290C-99AD-4154-A73D-BDA2948BE9F0" createtime="1797157785">
+	<control>
+	</control>
+	<hmi>
+		<oparea name="OA0" description="子工程0" detaildesc="" uuidforhmi="6E8ECBF0-206E-48F2-AA05-FB6EB233DD1B" redundance="0" id="0">
+			<!--服务器类型枚举type 0：本地数据服务器 1：操作站 2：单机 3：远程IO服务器 4：VH实时历史服务器 5：VH历史服务器 6：应用服务器-->
+			<server name="服务器_1" type="0" ctrladdr="192.168.1.78" addr="192.168.1.78"/>
+			<!--可组态工程师-->
+				<user>lmy</user>
+		</oparea>
+	</hmi>
+	<UserGroups>
+	</UserGroups><users>
+		<user name="lmy" isadmin="true" desc=""/>
+	</users>
+		<config oncolor="255" offcolor="65280" decimaldigits="3" noalarmconfigpanellightcolor="14474460" noalarmpanellightcolor="32768" FullAddress="" SleepAlarmSet="32" ClassicalStyle="1" redundance="0">
+		</config>
+		<timesync>
+		</timesync>
+</project>

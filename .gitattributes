@@ -1,0 +1,11 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+LICENSE text eol=lf
+*.plf binary
+*.dps binary
+*.dat binary
+*.db binary
+*.pic binary
+*.xlsx binary
+*.docx binary

@@ -1,0 +1,31 @@
+<OmniDriverRuntime version="2.0">
+    <Channel name="Siemens S7" type="tcp" concurrency="true">
+        <LogicalDevice name="plc10" id="" enable="1" group="DEFAULT">
+            <Property key="CPUSLOT" value="1" />
+            <Property key="DstTSAP" value="10.01" />
+            <Property key="LocalTSAP" value="10.00" />
+            <Property key="PDULength" value="960" />
+            <Property key="PLCModel" value="S7-1200" />
+            <Property key="RACK" value="0" />
+            <Property key="SOURCE" value="3" />
+            <RealDevice>
+                <Address>
+                    <Value>192.168.1.105:102</Value>
+                    <LinkDirection>0</LinkDirection>
+                    <ScanRate>1000</ScanRate>
+                    <Timeout>3000</Timeout>
+                    <ReconnectRate>5000</ReconnectRate>
+                    <ReconnectCount>0</ReconnectCount>
+                </Address>
+                <Address>
+                    <Value></Value>
+                    <LinkDirection>0</LinkDirection>
+                    <ScanRate>1000</ScanRate>
+                    <Timeout>3000</Timeout>
+                    <ReconnectRate>5000</ReconnectRate>
+                    <ReconnectCount>0</ReconnectCount>
+                </Address>
+            </RealDevice>
+        </LogicalDevice>
+    </Channel>
+</OmniDriverRuntime>

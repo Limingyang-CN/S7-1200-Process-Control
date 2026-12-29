@@ -1,0 +1,13 @@
+# Clock 宏（全局周期任务，Clock 宏延迟时间 100 ms）
+# 预分频：$100 计数 10 次 = 约 1000 ms
+# 心跳计数：$101 回绕 0..30000，Int（16 位 Word）
+# 唯一写入源：{EtherLink1}2@MW1534（站号 2）
+$100 = $100 + 1
+IF $100 < 10 THEN GOTO LABEL 1
+$100 = 0
+$101 = $101 + 1
+IF $101 < 30000 THEN GOTO LABEL 2
+$101 = 0
+LABEL 2
+{EtherLink1}2@MW1534 = $101
+LABEL 1

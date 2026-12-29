@@ -1,0 +1,10 @@
+*.lck
+*.bak
+*.log
+~$*
+~publish/
+Thumbs.db
+.DS_Store
+__pycache__/
+.venv/
+04_Delta_HMI/generated/
